@@ -2111,7 +2111,7 @@ window.ECHOES_DAYS = [
   {
     id: 'moscow-rock-1991',
     status: 'live',
-    on: '2026-12-05',
+    on: '2026-12-09',
     year: 1991,
     lat: 55.8336,
     lon: 37.4458,
@@ -3385,7 +3385,7 @@ window.ECHOES_DAYS = [
   {
     id: 'chanel-2-55',
     status: 'live',
-    on: '2026-12-09',
+    on: '2026-12-05',
     year: 1955,
     lat: 48.868,
     lon: 2.3265,
