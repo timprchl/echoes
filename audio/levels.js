@@ -189,6 +189,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1793965849
     }
   },
+  "chanel-2-55": {
+    "1": {
+      "before": -21.2,
+      "after": -20.1,
+      "mtime": 1796023331
+    },
+    "2": {
+      "before": -22.1,
+      "after": -20.0,
+      "mtime": 1796023332
+    },
+    "3": {
+      "before": -13.4,
+      "after": -19.8,
+      "mtime": 1796023333
+    },
+    "4": {
+      "before": -21.3,
+      "after": -20.2,
+      "mtime": 1796023335
+    },
+    "5": {
+      "before": -19.4,
+      "after": -19.9,
+      "mtime": 1796023346
+    }
+  },
   "channel-tunnel": {
     "1": {
       "before": -23.5,
@@ -432,6 +459,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1795423808
     }
   },
+  "germany-brazil-7-1": {
+    "1": {
+      "before": -16.3,
+      "after": -20.0,
+      "mtime": 1796023283
+    },
+    "2": {
+      "before": -21.9,
+      "after": -20.0,
+      "mtime": 1796023284
+    },
+    "3": {
+      "before": -24.2,
+      "after": -20.0,
+      "mtime": 1796023285
+    },
+    "4": {
+      "before": -22.5,
+      "after": -20.3,
+      "mtime": 1796023287
+    },
+    "5": {
+      "before": -19.1,
+      "after": -20.0,
+      "mtime": 1796023295
+    }
+  },
   "great-depression": {
     "1": {
       "before": -22.8,
@@ -511,6 +565,33 @@ window.ECHOES_LEVELS = {
       "before": -17.0,
       "after": -20.0,
       "mtime": 1794748095
+    }
+  },
+  "korean-war": {
+    "1": {
+      "before": -22.3,
+      "after": -20.1,
+      "mtime": 1796023272
+    },
+    "2": {
+      "before": -24.1,
+      "after": -20.0,
+      "mtime": 1796023273
+    },
+    "3": {
+      "before": -21.7,
+      "after": -20.0,
+      "mtime": 1796023275
+    },
+    "4": {
+      "before": -20.6,
+      "after": -20.0,
+      "mtime": 1796023276
+    },
+    "5": {
+      "before": -21.7,
+      "after": -20.1,
+      "mtime": 1796023278
     }
   },
   "krakatau": {
@@ -646,6 +727,60 @@ window.ECHOES_LEVELS = {
       "before": -18.4,
       "after": -20.0,
       "mtime": 1794850142
+    }
+  },
+  "moscow-rock-1991": {
+    "1": {
+      "before": -22.6,
+      "after": -20.1,
+      "mtime": 1796023241
+    },
+    "2": {
+      "before": -21.2,
+      "after": -20.1,
+      "mtime": 1796023243
+    },
+    "3": {
+      "before": -20.5,
+      "after": -20.0,
+      "mtime": 1796023254
+    },
+    "4": {
+      "before": -18.6,
+      "after": -20.0,
+      "mtime": 1796023255
+    },
+    "5": {
+      "before": -28.4,
+      "after": -20.2,
+      "mtime": 1796023266
+    }
+  },
+  "nato-founded": {
+    "1": {
+      "before": -22.2,
+      "after": -20.1,
+      "mtime": 1796023352
+    },
+    "2": {
+      "before": -23.7,
+      "after": -20.0,
+      "mtime": 1796023353
+    },
+    "3": {
+      "before": -21.7,
+      "after": -20.0,
+      "mtime": 1796023354
+    },
+    "4": {
+      "before": -16.3,
+      "after": -20.0,
+      "mtime": 1796023355
+    },
+    "5": {
+      "before": -24.0,
+      "after": -20.0,
+      "mtime": 1796023356
     }
   },
   "notre-dame-fire": {
@@ -810,6 +945,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1793544966
     }
   },
+  "statue-of-liberty": {
+    "1": {
+      "before": -21.6,
+      "after": -20.0,
+      "mtime": 1796023311
+    },
+    "2": {
+      "before": -20.3,
+      "after": -20.0,
+      "mtime": 1796023312
+    },
+    "3": {
+      "before": -22.4,
+      "after": -20.1,
+      "mtime": 1796023321
+    },
+    "4": {
+      "before": -22.8,
+      "after": -20.0,
+      "mtime": 1796023322
+    },
+    "5": {
+      "before": -28.5,
+      "after": -20.0,
+      "mtime": 1796023325
+    }
+  },
   "thai-cave-rescue": {
     "1": {
       "before": -20.0,
@@ -916,6 +1078,33 @@ window.ECHOES_LEVELS = {
       "before": -17.4,
       "after": -19.9,
       "mtime": 1795423781
+    }
+  },
+  "versailles": {
+    "1": {
+      "before": -18.7,
+      "after": -20.0,
+      "mtime": 1796023213
+    },
+    "2": {
+      "before": -23.9,
+      "after": -20.1,
+      "mtime": 1796023224
+    },
+    "3": {
+      "before": -17.7,
+      "after": -19.9,
+      "mtime": 1796023225
+    },
+    "4": {
+      "before": -18.8,
+      "after": -20.0,
+      "mtime": 1796023227
+    },
+    "5": {
+      "before": -22.8,
+      "after": -20.0,
+      "mtime": 1796023236
     }
   },
   "wright-flight": {

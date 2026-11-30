@@ -1618,7 +1618,7 @@ window.ECHOES_DAYS = [
 
   {
     id: 'korean-war',
-    status: 'draft',
+    status: 'live',
     on: '2026-12-06',
     year: 1950,
     lat: 37.956,
@@ -1632,6 +1632,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Coffee seller’s daughter, Ethiopia',
         style: 'Older Ethiopian woman speaking English with an Amharic accent, soft and fond',
+        voiceId: 'RILOU7YmBhvwJGDGjNmP', voiceName: 'Jane (british)',
         pitch: 1, rate: 0.9,
         text: 'My father polished his boots every night for a week before he left with the battalion. He promised to bring me snow, which I had never seen. He came back the next spring with stiff, frostbitten fingers and never spoke of the cold again.',
         note: 'Ethiopia sent an imperial guard battalion. Sixteen countries sent combat troops.',
@@ -1639,6 +1640,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Cinema usher',
         style: 'American man in his 20s, chatty, a little anxious',
+        voiceId: 'UgBBYS2sOqTuMpoF3BR0', voiceName: 'Mark (american)',
         pitch: 1, rate: 1.05,
         text: 'Before the cowboy picture the newsreel showed maps with big black arrows somewhere far across the ocean. We had just bought our first television, a tiny round screen in a huge cabinet. My uncle got his call-up papers that same week.',
         note: 'Television spread fast in American homes around 1950. Reservists who had only just come home were called up again.',
@@ -1646,6 +1648,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Farmer’s wife',
         style: 'East Asian woman in her 40s speaking English, plain and tired, slow',
+        voiceId: '19STyYD15bswVz51nqLf', voiceName: 'Samara X (british)',
         pitch: 0.95, rate: 0.9,
         text: 'Our houses had warm floors, heated by the kitchen fire beneath the stones. Summers flooded the rice paddies; in winter the north wind froze the river. Cabbage with red pepper sat in clay jars buried in the yard, and grandfather wore a horsehair hat.',
         note: 'Ondol underfloor heating, kimchi in buried onggi jars and the black horsehair gat are typically Korean. Hot, wet summers and bitterly cold winters both shaped the fighting.',
@@ -1653,6 +1656,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Refugee boy',
         style: 'Man in his 70s remembering being 10, East Asian accent, quiet and raw',
+        voiceId: 'NOpBlnGInO9m6vDvFkFC', voiceName: 'Spuds Oxley (american)',
         pitch: 0.9, rate: 0.9,
         text: 'Five years after the Japanese left, our country was still cut in two – Soviets in the north, Americans in the south. Then tanks rolled down from the north one Sunday at dawn, and the capital fell in three days. Soon soldiers came under a blue flag.',
         note: 'Korea was split in 1945 after Japanese colonial rule ended. Seoul fell on 28 June 1950 and later changed hands four times; UN troops came to the South’s aid.',
@@ -1660,6 +1664,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Farmer’s son, the 38th parallel',
         style: 'Korean man in his 30s speaking English, calm and sober',
+        voiceId: 'NFG5qt843uXKj4pFvR7C', voiceName: 'Adam Stone (british)',
         pitch: 0.9, rate: 0.9,
         text: 'On Sunday the twenty-fifth of June 1950, North Korean troops crossed the 38th parallel into South Korea. The Korean War lasted three years. It ended in 1953 with an armistice, not a peace treaty – and the border is still there today.',
         note: 'The armistice was signed at Panmunjom on 27 July 1953. The Demilitarized Zone still divides Korea.',
@@ -1725,7 +1730,7 @@ window.ECHOES_DAYS = [
 
   {
     id: 'versailles',
-    status: 'draft',
+    status: 'live',
     on: '2026-12-04',
     year: 1919,
     lat: 48.8049,
@@ -1739,6 +1744,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Student’s little sister, China',
         style: 'Older Chinese woman speaking English, gentle and slightly amused',
+        voiceId: 'zmcVlqmyk3Jpn5AVYcAL', voiceName: 'Sapphire (chinese)',
         pitch: 1.05, rate: 0.9,
         text: 'My older brother came home with ink on his hands and fire in his eyes. Far away, old men had signed papers that gave part of our land to another country. He marched all summer, and I carried his banners, not knowing what they said.',
         note: 'The treaty handed Germany’s rights in Shandong to Japan. Chinese students protested in the May Fourth Movement.',
@@ -1746,20 +1752,23 @@ window.ECHOES_DAYS = [
       {
         who: 'War widow',
         style: 'Woman in her late 20s, British accent, brisk but sad',
+        voiceId: 'ZF6FPAbjXT4488VcRRnw', voiceName: 'Amelia (british)',
         pitch: 1, rate: 1,
-        text: 'The guns had stopped the autumn before, but the flu was still taking people. Everyone wore black armbands, and the boys who came back had faces older than their fathers’. Some of us had just won the vote, so we bobbed our hair.',
-        note: 'The armistice came in November 1918; the Spanish flu raged until 1920. Women won the vote in several countries around then.',
+        text: 'I still set out two cups from habit. The telegrams have stopped, and the factories are turning back to ploughs and pots. Women who ran the lathes are told to go home, yet some of us cut our hair short anyway.',
+        note: 'After the First World War, women who had taken over wartime jobs were pushed out as soldiers returned. Short hair became a sign of new freedoms.',
       },
       {
         who: 'Hotel porter',
         style: 'Man in his 40s, French accent, polite and gossipy',
+        voiceId: 'xTZlmU8dKXdyk4XGYGFg', voiceName: 'Antoine (french)',
         pitch: 0.95, rate: 1,
-        text: 'Our grand hotel had never been so full as that spring. I greeted guests in French and a dozen halting tongues, hauled trunks up marble stairs, and stoked the stoves in the drizzle while the chestnut trees budded.',
-        note: 'Paris hotels filled with foreign officials and staff when the peace conference opened in January 1919. President Wilson had been cheered there in December 1918.',
+        text: 'Every room was taken that spring by men with leather cases and tired eyes. I hauled trunks up marble stairs and stoked the stoves in the drizzle, while chestnut trees budded along the avenue and bakers sold buttery bread.',
+        note: 'Paris hotels filled with foreign officials and staff when the peace conference opened in January 1919. Mild, damp springs with chestnut-lined avenues are typical of western Europe.',
       },
       {
         who: 'Delegation interpreter',
         style: 'Man in his 30s, precise, slight German accent, bitter',
+        voiceId: 'Jvf6TAXwMUVTSR20U0f9', voiceName: 'Klaus (german)',
         pitch: 0.9, rate: 0.95,
         text: 'They made the beaten side sign in a long room full of mirrors – the very room where their own empire had been proclaimed nearly fifty years before. One clause said the whole war was their fault. Back home they called it a dictated peace.',
         note: 'The German Empire was proclaimed in the Hall of Mirrors in 1871. Article 231 became known as the “war guilt clause”.',
@@ -1767,6 +1776,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Typist for the delegations, Versailles',
         style: 'Young Frenchwoman speaking English, clear and composed',
+        voiceId: 'dDpKZ6xv1gpboV4okVbc', voiceName: 'Alex (french)',
         pitch: 1.1, rate: 0.9,
         text: 'On the twenty-eighth of June 1919, Germany signed the Treaty of Versailles in the Hall of Mirrors near Paris, ending the First World War. It took land, colonies and huge sums from Germany – and left a bitterness that helped bring the next war.',
         note: 'The treaty came into force in January 1920. The USA never ratified it.',
@@ -1776,7 +1786,7 @@ window.ECHOES_DAYS = [
 
   {
     id: 'nato-founded',
-    status: 'draft',
+    status: 'live',
     on: '2026-12-10',
     year: 1949,
     lat: 38.8936,
@@ -1790,6 +1800,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Fisherman’s wife, Iceland',
         style: 'Icelandic woman in her 40s speaking English, low and calm, Nordic accent',
+        voiceId: '19STyYD15bswVz51nqLf', voiceName: 'Samara X (british)',
         pitch: 0.95, rate: 0.9,
         text: 'Our little country has never had an army, not one soldier. That spring the men argued in the square until someone threw stones and the air stung with gas. My husband came home, sat at the window and watched the grey sea all night.',
         note: 'Iceland had no armed forces but joined as a founding member. There was rioting in Reykjavík on 30 March 1949.',
@@ -1797,6 +1808,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Office girl',
         style: 'Woman in her early 20s, British accent, brisk and wry',
+        voiceId: 'ZF6FPAbjXT4488VcRRnw', voiceName: 'Amelia (british)',
         pitch: 1.1, rate: 1.05,
         text: 'Still rationing, four years after the war. Newsreels showed planes landing every few minutes with coal for a city cut off. Dad said only the Yanks could keep the Russians out now, and our minister had gone across the ocean to make them promise.',
         note: 'The Berlin Airlift ran from June 1948 to May 1949. The Western European foreign ministers crossed the Atlantic for the signing.',
@@ -1804,6 +1816,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Taxi driver',
         style: 'American man in his 50s, Southern drawl, easygoing',
+        voiceId: 'EkK5I93UQWFDigLMpZcX', voiceName: 'James (american)',
         pitch: 0.9, rate: 0.95,
         text: 'Spring come early and sticky that year, the river brown with rain. A row of flags went up outside a big hall downtown, and all week I drove men in heavy wool suits who spoke English with a dozen accents and never once tipped.',
         note: 'Delegations from twelve countries gathered in Washington in early April; the treaty was signed in the Departmental Auditorium.',
@@ -1811,6 +1824,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Bandsman',
         style: 'American man in his 30s, amused, a little ironic',
+        voiceId: 'wBXNqKUATyqu0RtYt25i', voiceName: 'Adam (american)',
         pitch: 0.95, rate: 1,
         text: 'Cherry blossom by the water, a few blocks from the President’s house. Countries from both sides of the ocean signed one promise: an attack on one is an attack on all. Our band played a cheerful show tune about having plenty of nothing.',
         note: 'In early April the cherry trees bloom along the Tidal Basin. The Marine Band played songs from “Porgy and Bess” at the ceremony, including “I Got Plenty o’ Nuttin’”.',
@@ -1818,6 +1832,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Usher at the signing hall, Washington',
         style: 'American woman in her 40s, clear and formal',
+        voiceId: '56AoDkrOh6qfVPDXZ7Pt', voiceName: 'Cassidy (american)',
         pitch: 1, rate: 0.9,
         text: 'On the fourth of April 1949, twelve countries signed the North Atlantic Treaty in Washington – the founding of NATO. Its core: an armed attack on one member is an attack on all. It was the West’s answer to the Soviet Union in the Cold War.',
         note: 'Founding members: USA, Canada, Britain, France, Belgium, the Netherlands, Luxembourg, Norway, Denmark, Iceland, Italy and Portugal. West Germany joined in 1955.',
@@ -2095,7 +2110,8 @@ window.ECHOES_DAYS = [
 
   {
     id: 'moscow-rock-1991',
-    status: 'draft',
+    status: 'live',
+    on: '2026-12-05',
     year: 1991,
     lat: 55.8336,
     lon: 37.4458,
@@ -2108,6 +2124,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Long-distance lorry driver, Brazil',
         style: 'Brazilian man in his 60s speaking English with a warm Portuguese accent, slow and nostalgic',
+        voiceId: 'NOpBlnGInO9m6vDvFkFC', voiceName: 'Spuds Oxley (american)',
         pitch: 0.9, rate: 0.9,
         text: 'My nephew left a cassette in my cab, copied so many times it hissed like rain. Loud guitars, a man shouting. He said that, not long before, boys somewhere far away could get into real trouble for a tape like that. I turned it up on the long empty roads.',
         note: 'Western rock and heavy metal had long been frowned upon or restricted in parts of the Eastern Bloc; fans passed around home-copied tapes.',
@@ -2115,6 +2132,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Touring sound engineer',
         style: 'British man in his 40s, dry and matter-of-fact, roadie humour',
+        voiceId: 'NFG5qt843uXKj4pFvR7C', voiceName: 'Adam Stone (british)',
         pitch: 0.9, rate: 1,
         text: 'That year we toured with a fax machine and a Walkman each. In January we watched the desert war over Kuwait live on satellite TV in a hotel bar. The Wall had been down nearly two years, and now even the far East of the old Iron Curtain wanted Western bands.',
         note: 'The Gulf War over Kuwait in January–February 1991 was the first war watched live around the clock on CNN. The Berlin Wall had fallen in November 1989; after it, Western bands could tour the former Eastern Bloc.',
@@ -2122,6 +2140,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Lighting rigger',
         style: 'Dutch woman in her 30s speaking English, practical and a little wistful',
+        voiceId: 'sP3q7DZvU8X3maXCONzw', voiceName: 'Kim (dutch)',
         pitch: 1.05, rate: 1,
         text: 'Early autumn, and the nights already bite with frost. Birch and pine at the edge of the field, a slow wide river, rows of identical concrete blocks on the horizon. We built the stage on an old runway under a low white sky.',
         note: 'The stage stood on a former airfield on the north-western edge of Moscow, next to the river. Birch forests, early frost and prefabricated concrete housing blocks point to northern Eastern Europe.',
@@ -2129,6 +2148,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Young conscript',
         style: 'Russian man around 19 speaking English with a strong Russian accent, quiet, a little ashamed and amazed',
+        voiceId: '3faLw6tqzw5w1UZMFTgL', voiceName: 'Nik Ivanov (russian)',
         pitch: 1, rate: 0.95,
         text: 'In August tanks rolled past the red fortress walls of our capital, and the coup against our president fell apart in three days. A month later they lined us up before a free metal concert – Soviet kids to the horizon. Some of us took off our helmets.',
         note: 'The failed coup of August 1991 against Gorbachev lasted three days and brought tanks past the Kremlin walls in Moscow. At the concert, soldiers and police formed cordons; some hit fans with batons, others joined in.',
@@ -2136,6 +2156,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Concert-goer, Moscow',
         style: 'Russian woman in her 50s speaking English with a light Russian accent, smiling, remembering her youth',
+        voiceId: 'jmuki9rdPecaWw4g7Exe', voiceName: 'Sarah (russian)',
         pitch: 1, rate: 0.92,
         text: 'On the twenty-eighth of September 1991, on the Tushino airfield in Moscow, AC/DC, Metallica and others played Monsters of Rock for free. Half a million of us, maybe more. Three months later the Soviet Union was gone.',
         note: 'The concert was filmed and released as “For Those About to Rock: Monsters in Moscow”. The Soviet Union was formally dissolved on 26 December 1991.',
@@ -2258,7 +2279,6 @@ window.ECHOES_DAYS = [
   {
     id: 'messi-world-cup-2022',
     status: 'draft',
-    on: '2026-12-05',
     year: 2022,
     lat: 25.4207,
     lon: 51.4904,
@@ -2286,8 +2306,8 @@ window.ECHOES_DAYS = [
         who: 'Taxi driver from Kerala',
         style: 'Indian man in his 40s speaking English with a Malayali accent, talkative and proud',
         pitch: 0.95, rate: 1.05,
-        text: 'December, still a warm evening. Flat sand to the horizon, cranes everywhere, glass towers that were not there when I came. The call to prayer over the motorway, a new metro with no driver at all. My passengers spoke Spanish and French, the signs Arabic.',
-        note: 'Qatar lies on a flat desert peninsula in the Persian Gulf; most of its workforce comes from South Asia, many from the Indian state of Kerala. The driverless Doha Metro opened in 2019.',
+        text: 'Evenings are mild now, but by noon the heat bakes the sand. The call to prayer drifts over the highway, and on the radio Arabic gives way to Malayalam. Home is a long flight away, so I send money back each month.',
+        note: 'Hot desert climate with sandy terrain and Arabic as the main language. Many migrant workers in the Arabian Peninsula come from Kerala in India, and Malayalam is widely heard there.',
       },
       {
         who: 'Fan in sky blue and white',
@@ -2628,7 +2648,7 @@ window.ECHOES_DAYS = [
 
   {
     id: 'statue-of-liberty',
-    status: 'draft',
+    status: 'live',
     on: '2026-12-08',
     year: 1886,
     lat: 40.6892,
@@ -2642,6 +2662,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Weaver, Sicily',
         style: 'Sicilian woman in her 60s speaking English with an Italian accent, wistful and earthy',
+        voiceId: '75MqelvgFq5upx0r44WK', voiceName: 'Ginevra (italian)',
         pitch: 1, rate: 0.9,
         text: 'A letter came from my cousin, who had crossed the ocean to work on the docks. He wrote that the whole city had been wet and grey that day, and still nobody went home. He had cheered for a stranger, he said, a stranger who would never speak a word.',
         note: 'In the 1880s millions of Europeans, many from Italy and Ireland, emigrated across the Atlantic.',
@@ -2649,6 +2670,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Telegraph boy',
         style: 'Older man remembering his boyhood, brisk and cheerful',
+        voiceId: 'NOpBlnGInO9m6vDvFkFC', voiceName: 'Spuds Oxley (american)',
         pitch: 1.05, rate: 1.05,
         text: 'Wires everywhere now – the telegraph, and the new talking machine on the wall of the bank that only rich men used. Electric arc lamps fizzed in the main street, ladies wore bustles, and gentlemen rode those tall bicycles with one giant wheel.',
         note: 'The 1880s: telephones were new, electric street lighting was spreading, and the penny-farthing bicycle was in fashion.',
@@ -2656,6 +2678,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Oyster seller',
         style: 'Irish-American man in his 40s, loud and jovial',
+        voiceId: 'qwaVDEGNsBllYcZO1ZOJ', voiceName: 'Patrick (irish)',
         pitch: 0.9, rate: 1.05,
         text: 'A raw October day, rain and fog rolling over the harbour. Ferries, tall ships, tugboats tooting. At my stall I heard Irish, German, Italian, Yiddish – half the city just off the boat. Across the water, the new great bridge with its stone towers.',
         note: 'New York Harbor was the main gateway for immigrants. The Brooklyn Bridge had opened in 1883.',
@@ -2663,6 +2686,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Sailor on a steamship',
         style: 'American man in his 30s, hearty and proud',
+        voiceId: 'EkK5I93UQWFDigLMpZcX', voiceName: 'James (american)',
         pitch: 0.9, rate: 1,
         text: 'Our guns fired the salute, and every whistle in the harbour screamed. Through the fog we could barely see her: a copper woman taller than a church, torch raised, a gift from the French to our republic. Downtown, clerks threw ticker tape from the windows.',
         note: 'The statue is about 46 m tall, 93 m with pedestal. It was originally copper-brown; the green patina formed over the next decades.',
@@ -2670,6 +2694,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Dock worker, New York',
         style: 'American man in his 50s, New York accent, warm storyteller',
+        voiceId: 'aOZ9Pl8uWUTet0DS7PYP', voiceName: 'Scott (new york)',
         pitch: 0.9, rate: 0.95,
         text: 'On the twenty-eighth of October 1886, the Statue of Liberty was unveiled on Bedloe’s Island in New York Harbor. Sculpted by Frédéric Auguste Bartholdi, she was a gift from France. President Cleveland stood there in the rain.',
         note: 'From 1892, immigrants landed at nearby Ellis Island, passing the statue on the way.',
@@ -2942,7 +2967,6 @@ window.ECHOES_DAYS = [
   {
     id: 'baumgartner-jump',
     status: 'draft',
-    on: '2026-12-07',
     year: 2012,
     lat: 33.3016,
     lon: -104.5305,
@@ -2963,8 +2987,8 @@ window.ECHOES_DAYS = [
         who: 'Teenager',
         style: 'Young man around 18, upbeat and slangy',
         pitch: 1.05, rate: 1.1,
-        text: 'That autumn everyone did a silly horse-riding dance from a Korean pop song. The world was supposed to end in December, according to an ancient calendar. I watched everything live on a video website, and my phone had just learned to talk back.',
-        note: '2012: “Gangnam Style”, the Maya-calendar doomsday rumours, YouTube livestreams and Siri.',
+        text: 'That year Gangnam Style was everywhere, a rover had just landed on Mars, and Obama was up for re-election. The Maya calendar promised doomsday in December. I watched a record livestream online; my phone had just learned to talk.',
+        note: '2012: “Gangnam Style”, the Curiosity landing on Mars, Obama’s re-election, the Maya-calendar doomsday rumours, YouTube livestreams and Siri. Together these pin the year to 2012.',
       },
       {
         who: 'Rancher’s daughter',
@@ -2977,8 +3001,8 @@ window.ECHOES_DAYS = [
         who: 'Mission controller',
         style: 'American man in his 60s, calm, measured, still awed',
         pitch: 0.85, rate: 0.95,
-        text: 'A capsule hung beneath a balloon taller than a skyscraper, thirty-nine kilometres up. The Austrian stood on the step, saluted, and let himself fall. He broke the speed of sound with his own body, spinning, before his parachute opened.',
-        note: 'He fell freely for more than four minutes; at one point he spun dangerously but regained control.',
+        text: 'Control room, countdown: a capsule under a helium balloon, thirty-nine kilometres above the American desert. An Austrian daredevil in a white suit stepped off, broke the speed of sound in free fall, spun, and the whole world watched live.',
+        note: 'He fell freely for more than four minutes, broke the sound barrier without an engine and briefly spun out of control before regaining it. The country (USA) is named, and the record-breaking jump is now recognisable.',
       },
       {
         who: 'Rancher, Roswell',
@@ -2992,7 +3016,8 @@ window.ECHOES_DAYS = [
 
   {
     id: 'germany-brazil-7-1',
-    status: 'draft',
+    status: 'live',
+    on: '2026-12-07',
     year: 2014,
     lat: -19.8659,
     lon: -43.9711,
@@ -3005,6 +3030,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Butcher, Namibia',
         style: 'Namibian man in his 60s speaking English with a German-Namibian accent, gruff and kind',
+        voiceId: 'A9evEp8yGjv4c3WsIKuY', voiceName: 'Ralf Eisend (german)',
         pitch: 0.85, rate: 0.95,
         text: 'A cold winter evening in our little town, the television set up in the beer garden. People cheered at first, then less, then not at all. After half an hour the place was quiet. Too much luck, my neighbour said – it felt almost indecent.',
         note: 'Namibia has a small German-speaking community from colonial times; the match was shown live in the evening.',
@@ -3012,6 +3038,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Student',
         style: 'Young woman in her early 20s, bubbly and ironic',
+        voiceId: 'r1KmysJdVYZjJCm4mL3b', voiceName: 'Jessica (american)',
         pitch: 1.1, rate: 1.1,
         text: 'Everyone I knew had a smartphone by then, and the group chats never slept. We took photos of ourselves at arm\'s length and posted them before breakfast. Music came from the internet, not from discs.',
         note: '2010s: smartphones, messaging apps, selfies and streaming were everyday life, a broad zeitgeist clue without a specific year.',
@@ -3019,6 +3046,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Street cook',
         style: 'Brazilian woman in her 40s speaking English with a Portuguese accent, warm and sing-song',
+        voiceId: '56AoDkrOh6qfVPDXZ7Pt', voiceName: 'Cassidy (american)',
         pitch: 1.05, rate: 1.05,
         text: 'Winter here, but still warm at noon. Rolling hills of red earth, iron mines, old towns with golden baroque churches. I sell little cheese breads from my cart, and everyone around me chats in fast, cheerful Portuguese.',
         note: 'The state of Minas Gerais is known for its mines, colonial baroque towns and pão de queijo, cheese bread.',
@@ -3026,6 +3054,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Home fan',
         style: 'Brazilian man in his 30s speaking English with a Portuguese accent, still pained',
+        voiceId: 'NFG5qt843uXKj4pFvR7C', voiceName: 'Adam Stone (british)',
         pitch: 0.9, rate: 1,
         text: 'Our star was injured, our captain suspended. After eleven minutes, one–nil to the Germans; after twenty-nine minutes, five–nil. Grown men cried, children hid their faces in their flags. In the end seven–one. At home, at our own World Cup.',
         note: 'Germany scored four goals between the 23rd and 29th minute. It was Brazil’s heaviest ever World Cup defeat.',
@@ -3033,6 +3062,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Groundsman, Belo Horizonte',
         style: 'Brazilian man in his 50s speaking English with a Portuguese accent, sad but dignified',
+        voiceId: 'MFZUKuGQUsGJPQjTS4wC', voiceName: 'Jon (american)',
         pitch: 0.85, rate: 0.95,
         text: 'On the eighth of July 2014, in the World Cup semi-final at the Mineirão in Belo Horizonte, Germany beat Brazil seven–one. Miroslav Klose scored his sixteenth World Cup goal, a record. Five days later Germany were world champions.',
         note: 'In Brazil, the match is remembered as the “Mineiraço”.',
@@ -3354,7 +3384,7 @@ window.ECHOES_DAYS = [
 
   {
     id: 'chanel-2-55',
-    status: 'draft',
+    status: 'live',
     on: '2026-12-09',
     year: 1955,
     lat: 48.868,
@@ -3368,6 +3398,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Schoolteacher, Argentina',
         style: 'Older Argentine woman speaking English with a Spanish accent, warm and nostalgic',
+        voiceId: 'pBZVCk298iJlHAcHQwLr', voiceName: 'Leoni Vergara (spanish)',
         pitch: 1, rate: 0.9,
         text: 'My mother carried her handbag like a baby, always in one hand, never free. Then a cousin sent a magazine from across the ocean, and on one page a lady stood with both hands in her pockets, her bag hanging from a thin golden chain. I cut that page out and kept it for forty years.',
         note: 'Until the 1950s, elegant handbags were mostly carried in the hand or on the arm.',
@@ -3375,6 +3406,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Typist',
         style: 'Young woman in her early 20s, bright and quick, a little cheeky',
+        voiceId: 'r1KmysJdVYZjJCm4mL3b', voiceName: 'Jessica (american)',
         pitch: 1.1, rate: 1.05,
         text: 'The war was ten years behind us and the ration books were finally gone. On the jukebox a band sang about rocking around the clock. Every woman in the magazines was squeezed into a corset and a wasp waist, and I could barely breathe in mine.',
         note: 'Rationing ended in Britain in 1954; “Rock Around the Clock” was a hit in 1955. Dior’s “New Look” with its tight waists ruled fashion.',
@@ -3382,20 +3414,23 @@ window.ECHOES_DAYS = [
       {
         who: 'Seamstress',
         style: 'Woman in her 40s speaking English with a French accent, precise and dry',
+        voiceId: '1hIScOW98xkqE5ttC10C', voiceName: 'Mariva Viva Muse (french)',
         pitch: 1, rate: 1,
-        text: 'A grey February, slush on the cobbles and smoke from the chestnut sellers. From our attic workshop we saw only grey rooftops and chimney pots. At noon we ran down for bread and a little red wine, and the old men in the café kissed us twice on the cheeks.',
-        note: 'Grey zinc roofs, chestnut sellers in winter and kisses on both cheeks: a big Western European city.',
+        text: 'A grey winter morning, wet snow on the cobbles and a coal stove smoking in our attic workshop. At noon we ran down for bread and a glass of red wine, and the old men in the café lifted their caps and teased us.',
+        note: 'Cobbles, coal stoves, bread and red wine in a café: a cold-winter city in Western or Southern Europe.',
       },
       {
         who: 'Leatherworker',
         style: 'French man in his 50s speaking English with a French accent, proud craftsman, gentle',
+        voiceId: 'xTZlmU8dKXdyk4XGYGFg', voiceName: 'Antoine (french)',
         pitch: 0.9, rate: 0.95,
-        text: 'Mademoiselle had come back at seventy, and the French papers had laughed at her first new show. Now she wanted a bag in quilted lambskin, stitched in diamonds like a stable boy’s jacket, a lining the burgundy of her old convent uniform, and a long chain so a woman’s hands stay free.',
+        text: 'Mademoiselle, seventy and back after years away, had the French papers laughing at her comeback. Now she wanted quilted lambskin, a burgundy lining like her convent uniform, a secret pocket for letters, and a long chain to free a woman\'s hands.',
         note: 'Chanel reopened her house in 1954 after fifteen years; the French press first mocked the comeback, American buyers loved it.',
       },
       {
         who: 'Saleswoman, rue Cambon, Paris',
         style: 'Elegant Parisian woman in her 30s speaking English with a French accent, composed and amused',
+        voiceId: '8pUlMjxRlg5lKBiTtQfk', voiceName: 'Luna Spencer (french)',
         pitch: 1.05, rate: 0.95,
         text: 'In February 1955, Coco Chanel presented her quilted handbag on a chain strap here in Paris. She named it after its birthday, February fifty-five: the 2.55. Soon every woman wanted one – and everyone tried to copy it.',
         note: 'The 2.55 has hardly changed since; it is one of the most copied handbags in the world.',

@@ -49,6 +49,13 @@ window.ECHOES_AUDIO = {
     "4": "89f0e48b",
     "5": "de5d76f3"
   },
+  "chanel-2-55": {
+    "1": "c90d17f9",
+    "2": "6813ae45",
+    "3": "b2f1d147",
+    "4": "0498d43a",
+    "5": "e9e058ca"
+  },
   "channel-tunnel": {
     "1": "9e2ae5ce",
     "2": "6e16ed55",
@@ -112,6 +119,13 @@ window.ECHOES_AUDIO = {
     "4": "7eae8f63",
     "5": "ad9379fc"
   },
+  "germany-brazil-7-1": {
+    "1": "f36b9fb9",
+    "2": "0f3ba115",
+    "3": "5ecfb8e0",
+    "4": "978d7b39",
+    "5": "b9a741fd"
+  },
   "great-depression": {
     "1": "817d565e",
     "2": "93062fd6",
@@ -132,6 +146,13 @@ window.ECHOES_AUDIO = {
     "3": "574a793f",
     "4": "533bd651",
     "5": "9210e853"
+  },
+  "korean-war": {
+    "1": "6e0b30c9",
+    "2": "ecfd998d",
+    "3": "7bccc64f",
+    "4": "af9efa74",
+    "5": "a5ded382"
   },
   "krakatau": {
     "1": "090cf3a3",
@@ -167,6 +188,20 @@ window.ECHOES_AUDIO = {
     "3": "44938ca7",
     "4": "390282b9",
     "5": "cf3e51a4"
+  },
+  "moscow-rock-1991": {
+    "1": "3fdb56b0",
+    "2": "fb6b2efd",
+    "3": "83452fc4",
+    "4": "eafb8dd6",
+    "5": "427bf219"
+  },
+  "nato-founded": {
+    "1": "ef2e00ba",
+    "2": "eba64f9e",
+    "3": "480367ed",
+    "4": "b888fa2d",
+    "5": "77b6a805"
   },
   "notre-dame-fire": {
     "1": "2ef5b4ca",
@@ -210,6 +245,13 @@ window.ECHOES_AUDIO = {
     "4": "288e21ec",
     "5": "331b8a6d"
   },
+  "statue-of-liberty": {
+    "1": "eb3e05d6",
+    "2": "29c3bdf7",
+    "3": "fbb8432f",
+    "4": "892cbaf8",
+    "5": "a8c1d207"
+  },
   "thai-cave-rescue": {
     "1": "4160fc6c",
     "2": "a900e60f",
@@ -238,6 +280,13 @@ window.ECHOES_AUDIO = {
     "4": "c3bb3220",
     "5": "e1dc5a49"
   },
+  "versailles": {
+    "1": "55a0baab",
+    "2": "24db2bd3",
+    "3": "a41065fc",
+    "4": "88264514",
+    "5": "b0d2a536"
+  },
   "wright-flight": {
     "1": "a09663c4",
     "2": "aac8ecb4",
@@ -246,4 +295,4 @@ window.ECHOES_AUDIO = {
     "5": "73b54c78"
   }
 };
-window.ECHOES_AUDIO_VERSION = 1795423823; // gegen veraltete Aufnahmen im Browser-Cache
+window.ECHOES_AUDIO_VERSION = 1796023358; // gegen veraltete Aufnahmen im Browser-Cache
