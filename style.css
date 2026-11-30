@@ -1312,3 +1312,5 @@ button.cr-icon { border: none; background: none; cursor: pointer; font-family: i
 .games-list a { flex-direction: column; align-items: flex-start; gap: 4px; }
 .games-list b { font: 400 20px/1.2 var(--serif); }
 .games-list span { font-size: 14px; line-height: 1.45; color: #555; }
+.games-more { margin: 28px 0 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
+.games-more a { color: var(--muted); text-underline-offset: 3px; }
