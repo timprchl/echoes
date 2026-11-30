@@ -1197,21 +1197,26 @@
         : t().resultHit(last.heard, state.guesses.length)}</p>
       ${state.named?.ok ? `<p class="named"${d(1.7)}>${t().resultNamed(state.named.bonus)}</p>` : ''}
       <p class="summary"${d(2.6)}>${esc(day.summary)}</p>
-      <p class="when"${d(2.9)}>${t().notes}</p>
       <div class="result-actions"${d(3)}>
         ${TEST ? '<button class="pill" id="againBtn">Play again</button>' : `<button class="pill" id="shareBtn">${t().share}</button>`}
         ${EchoesStats.available() && !TEST && !ARCHIVE ? `<button class="pill ghost" id="statsBtn">${t().everyone}</button>` : ''}
       </div>
-      ${moreHtml(d(3.05))}
-      ${installHtml(d(3.3))}
-      ${ARCHIVE ? `<p class="come-back"${d(3.2)}>${t().archiveNote} <a href="archive.html">${t().backArchive}</a></p>`
-        : `${TEST ? '' : statsHtml(d(3.1))}
-      ${tomorrowText() ? `<p class="tomorrow"${d(3.15)}>${tomorrowText()}</p>` : ''}
-      <p class="come-back"${d(3.2)}>${streak > 1 ? `<b>${t().streak(streak)}</b> · ` : ''}<span id="nextIn">${t().nextIn(Echoes.untilMidnight())}</span></p>
-      ${!TEST && window.EchoesAccount?.reminders() ? `<p class="remind-cta"${d(3.3)}>${EchoesAccount.daily() ? `<span>${t().reminded}</span>`
-        : `<button class="pill ghost" id="remindCta">${t().remind}</button>`}</p>` : ''}
-      ${!TEST && window.EchoesAccount?.available() && !EchoesAccount.signedIn() ? `<p class="acct-cta"${d(3.4)}><button class="textbtn" id="acctCta">${t().keepStreak}</button></p>` : ''}`}
-      ${gamesHtml(d(3.6))}
+      ${/* 1. Wiederkommen: morgen, Countdown, Erinnerung, Konto – direkt unter dem Ergebnis, alles an einer Stelle */''}
+      ${ARCHIVE ? `<p class="come-back"${d(3.1)}>${t().archiveNote} <a href="archive.html">${t().backArchive}</a></p>`
+        : `<div class="return-box"${d(3.1)}>
+        ${tomorrowText() ? `<p class="tomorrow">${tomorrowText()}</p>` : ''}
+        <p class="come-back">${streak > 1 ? `<b>${t().streak(streak)}</b> · ` : ''}<span id="nextIn">${t().nextIn(Echoes.untilMidnight())}</span></p>
+        ${!TEST && window.EchoesAccount?.reminders() ? `<p class="remind-cta">${EchoesAccount.daily() ? `<span>${t().reminded}</span>`
+          : `<button class="pill ghost" id="remindCta">${t().remind}</button>`}</p>` : ''}
+        ${!TEST && window.EchoesAccount?.available() && !EchoesAccount.signedIn() ? `<p class="acct-cta"><button class="textbtn" id="acctCta">${t().keepStreak}</button></p>` : ''}
+      </div>
+      ${TEST ? '' : statsHtml(d(3.3))}`}
+      ${/* 2. Jetzt weiterspielen: Archiv, App auf den Home-Bildschirm */''}
+      ${moreHtml(d(3.5))}
+      ${installHtml(d(3.6))}
+      ${/* 3. Woanders hin – zuletzt; der Hinweis auf 1–5 steht direkt über den Stimmen-Knöpfen */''}
+      ${gamesHtml(d(3.7))}
+      <p class="when notes-hint"${d(3.8)}>${t().notes}</p>
     </div>`;
   }
 

@@ -1318,3 +1318,10 @@ button.cr-icon { border: none; background: none; cursor: pointer; font-family: i
 /* Nach der Runde: tägliche Erinnerung per E-Mail */
 .remind-cta { margin: 16px 0 0; text-align: center; font-size: 13px; color: var(--muted); }
 .remind-cta .pill { font-size: 14px; padding: 10px 20px; }
+
+/* Ergebnis: „Wiederkommen“ als ein Block direkt unter dem Ergebnis */
+.return-box { margin: 26px auto 0; padding: 18px 20px 20px; max-width: 420px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
+.return-box .tomorrow { margin: 0; }
+.return-box .come-back { margin: 8px 0 0; }
+.return-box .acct-cta { margin-top: 12px; }
+.result p.when.notes-hint { margin: 28px 0 0; }
