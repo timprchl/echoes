@@ -1314,3 +1314,7 @@ button.cr-icon { border: none; background: none; cursor: pointer; font-family: i
 .games-list span { font-size: 14px; line-height: 1.45; color: #555; }
 .games-more { margin: 28px 0 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
 .games-more a { color: var(--muted); text-underline-offset: 3px; }
+
+/* Nach der Runde: tägliche Erinnerung per E-Mail */
+.remind-cta { margin: 16px 0 0; text-align: center; font-size: 13px; color: var(--muted); }
+.remind-cta .pill { font-size: 14px; padding: 10px 20px; }

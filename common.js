@@ -194,9 +194,22 @@ window.Echoes = (() => {
     if (foot) foot.hidden = !DEV;
   });
 
-  // Herkunft: ?ref=reddit usw. – beim ersten Besuch gemerkt (kein Cookie, nur dieser Browser), wird mit jeder Runde gemeldet
+  // Herkunft: ?ref=reddit oder ?utm_source=listdle, sonst die verweisende Seite (nur ihr Name, z. B. „reddit“) –
+  // beim ersten Besuch gemerkt (kein Cookie, nur dieser Browser), wird mit jeder Runde gemeldet
   (() => {
-    const r = (params.get('ref') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 30);
+    const clean = s => (s || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 30);
+    const KNOWN = { 't.co': 'x', 'twitter.com': 'x', 'x.com': 'x', 'bsky.app': 'bluesky', 'news.ycombinator.com': 'hackernews',
+      'l.instagram.com': 'instagram', 'l.facebook.com': 'facebook', 'lm.facebook.com': 'facebook', 'm.facebook.com': 'facebook', 'out.reddit.com': 'reddit',
+      'old.reddit.com': 'reddit', 'com.google.android.gm': 'gmail', 'mail.google.com': 'gmail', 'duckduckgo.com': 'duckduckgo' };
+    let from = '';
+    try {
+      const host = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : '';
+      if (host && host !== location.hostname && !/(^|\.)hearechoes\.com$/.test(host)) {
+        const parts = host.split('.'); // google.co.uk → google, playlin.io → playlin
+        from = KNOWN[host] || parts[Math.max(0, parts.length - (/^(co|com|org|net)$/.test(parts.at(-2)) && parts.length > 2 ? 3 : 2))];
+      }
+    } catch {}
+    const r = clean(params.get('ref')) || clean(params.get('utm_source')) || clean(from);
     if (r && !store.get('echoes.ref')) store.set('echoes.ref', r);
   })();
   const refSource = () => store.get('echoes.ref') || null;

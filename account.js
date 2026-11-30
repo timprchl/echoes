@@ -6,6 +6,9 @@ window.EchoesAccount = (() => {
   const API = STATS_URL; // lokal leer (dann keine Konten), außer mit ?stats=local
   // Schalter: Konten erst zeigen, wenn Server, Datenbank und Mailversand live sind (lokal mit ?stats=local immer)
   const LIVE = true;
+  // Tägliche Erinnerungs-Mail: erst zeigen, wenn der Server sie kann (tools/enable_daily.sh stellt das um)
+  const DAILY = false;
+  const reminders = () => available() && (DAILY || Echoes.DEV);
   const session = () => store.get('echoes.session');
   const signedIn = () => !!session()?.token;
   const available = () => !!API && (LIVE || Echoes.DEV);
@@ -37,6 +40,7 @@ window.EchoesAccount = (() => {
       if (!local || (!local.done && p.done)) store.set(key, p.state);
       if (p.done && !p.archive) played.add(p.day_no);
     }
+    store.set('echoes.daily', !!me.daily); // für den Hinweis nach der Runde („Remind me tomorrow“)
     store.set('echoes.played', [...played].sort((a, b) => a - b).slice(-400));
     // was nur auf diesem Gerät liegt (z. B. vor der ersten Anmeldung gespielt), hochladen
     const uploads = [];
@@ -62,7 +66,7 @@ window.EchoesAccount = (() => {
   }
 
   // --- Fenster: anmelden (E-Mail → Code) oder Konto verwalten ---
-  let dlg = null, step = 'email', email = '', news = false, error = '', busy = false, devCode = '';
+  let dlg = null, step = 'email', email = '', news = false, daily = false, error = '', busy = false, devCode = '';
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   function render() {
     const s = session();
@@ -73,27 +77,33 @@ window.EchoesAccount = (() => {
         <p class="acct-sub">Signed in as <b>${esc(s.email)}</b></p>
         <p class="acct-perks">Your streak and results are saved on every device – including the days you replay in the archive.</p>
         <a class="pill" href="archive.html">Open the archive</a>
+        ${reminders() ? `<label class="acct-check"><input type="checkbox" id="acctDaily"${me?.daily ?? store.get('echoes.daily') ? ' checked' : ''}> E-mail me each morning when the new event is out</label>` : ''}
         <label class="acct-check"><input type="checkbox" id="acctNews"${me?.news ? ' checked' : ''}> Send me occasional news about Echoes</label>
         <div class="acct-foot">
           <button class="textbtn" data-act="logout">Sign out</button>
           <button class="textbtn danger" data-act="delete">Delete account</button>
         </div>
         ${error ? `<p class="acct-err">${esc(error)}</p>` : ''}`;
+      if (dlg.querySelector('#acctDaily')) dlg.querySelector('#acctDaily').onchange = async e => {
+        try { await setDaily(e.target.checked); } catch (err) { error = err.message; render(); }
+      };
       dlg.querySelector('#acctNews').onchange = async e => {
         try { await call('/api/news', { news: e.target.checked }); if (me) me.news = e.target.checked; } catch (err) { error = err.message; render(); }
       };
     } else if (step === 'email') {
       dlg.innerHTML = `
         <button class="acct-x" data-act="close" aria-label="Close">×</button>
-        <h2>Keep your streak</h2>
-        <p class="acct-perks">Sign in with your e-mail – free and optional. Your streak and results are saved on every device, including your archive replays.</p>
+        <h2>${daily ? 'Get tomorrow’s event by e-mail' : 'Keep your streak'}</h2>
+        <p class="acct-perks">${daily ? 'One short mail each morning when the new event is out – free, and you can stop it with one click. Signing in also saves your streak on every device.'
+          : 'Sign in with your e-mail – free and optional. Your streak and results are saved on every device, including your archive replays.'}</p>
         <form data-act="send">
           <input type="email" id="acctEmail" placeholder="you@example.com" autocomplete="email" required value="${esc(email)}">
+          ${reminders() ? `<label class="acct-check"><input type="checkbox" id="acctDailyIn"${daily ? ' checked' : ''}> E-mail me each morning when the new event is out (optional)</label>` : ''}
           <label class="acct-check"><input type="checkbox" id="acctNewsIn"${news ? ' checked' : ''}> Send me occasional news about Echoes (optional)</label>
           ${error ? `<p class="acct-err">${esc(error)}</p>` : ''}
           <button class="pill"${busy ? ' disabled' : ''}>${busy ? 'Sending …' : 'Send me a code'}</button>
         </form>
-        <p class="acct-small">We only use your address to sign you in${news ? ' and for the news you asked for' : ''}. <a href="privacy.html">Privacy</a></p>`;
+        <p class="acct-small">We only use your address to sign you in${daily || news ? ' and for the mails you ticked' : ''}. <a href="privacy.html">Privacy</a></p>`;
       setTimeout(() => dlg.querySelector('#acctEmail')?.focus(), 30);
     } else {
       dlg.innerHTML = `
@@ -116,10 +126,10 @@ window.EchoesAccount = (() => {
   }
   async function send() {
     const input = dlg.querySelector('#acctEmail');
-    if (input) { email = input.value.trim(); news = dlg.querySelector('#acctNewsIn').checked; }
+    if (input) { email = input.value.trim(); news = dlg.querySelector('#acctNewsIn').checked; daily = !!dlg.querySelector('#acctDailyIn')?.checked; }
     busy = true; error = ''; render();
     try {
-      const r = await call('/api/auth/start', { email, news });
+      const r = await call('/api/auth/start', { email, news, daily });
       devCode = r.devCode || ''; // nur lokal beim Testen
       step = 'code';
     } catch (e) { error = e.message; }
@@ -132,13 +142,15 @@ window.EchoesAccount = (() => {
       const r = await call('/api/auth/verify', { email, code });
       store.set('echoes.session', { token: r.token, email: r.email });
       step = 'email'; devCode = '';
+      if (daily) store.set('echoes.daily', true);
       await sync();
+      document.dispatchEvent(new CustomEvent('echoes:account'));
     } catch (e) { error = e.message; }
     busy = false; render();
   }
   async function logout() {
     try { await call('/api/logout', {}); } catch {}
-    store.del('echoes.session'); me = null; error = '';
+    store.del('echoes.session'); store.del('echoes.daily'); me = null; error = '';
     paintButton(); render();
   }
   async function remove() {
@@ -149,8 +161,21 @@ window.EchoesAccount = (() => {
       paintButton(); render();
     } catch (e) { error = e.message; render(); }
   }
-  function open() {
+  async function setDaily(on) {
+    await call('/api/daily', { daily: !!on });
+    if (me) me.daily = !!on;
+    store.set('echoes.daily', !!on);
+  }
+  // „Remind me tomorrow“ nach der Runde: angemeldet → sofort einschalten; sonst Anmeldefenster mit gesetztem Häkchen
+  async function remind() {
+    if (!reminders()) return false;
+    if (signedIn()) { await setDaily(true); return true; }
+    open({ daily: true });
+    return false;
+  }
+  function open(opts) {
     if (!available()) return;
+    daily = reminders() && !!opts?.daily;
     if (!dlg) {
       dlg = document.createElement('dialog');
       dlg.className = 'acct';
@@ -178,12 +203,12 @@ window.EchoesAccount = (() => {
       b.className = 'circle acct-btn';
       b.setAttribute('aria-label', 'Account');
       b.innerHTML = ICON;
-      b.onclick = open;
+      b.onclick = () => open();
       help.before(b);
       paintButton();
     }
     sync();
   });
 
-  return { available, signedIn, open, sync, saveDay, email: () => session()?.email || '' };
+  return { available, signedIn, open, sync, saveDay, remind, reminders, daily: () => signedIn() && !!store.get('echoes.daily'), email: () => session()?.email || '' };
 })();

@@ -8,6 +8,8 @@
     day: n => `No. ${String(n).padStart(3, '0')} · Today’s event`,
     archiveDay: n => `No. ${String(n).padStart(3, '0')} · Archive`,
     keepStreak: 'Keep your streak on every device – sign in',
+    remind: 'Remind me tomorrow by e-mail',
+    reminded: '✓ We’ll e-mail you each morning when the new event is out',
     backArchive: 'Back to the archive',
     archiveNote: 'Archive round – does not count towards your streak.',
     voiceTag: 'Voice',
@@ -104,6 +106,8 @@
   };
   // auf einem anderen Gerät schon fertig gespielt (kommt beim Abgleich nach dem Laden): diesen Stand zeigen
   document.addEventListener('echoes:synced', () => { if (!TEST && !state.done && store.get(KEY)?.done) location.reload(); });
+  // nach dem Anmelden über „Remind me tomorrow“: Knopf durch die Bestätigung ersetzen
+  document.addEventListener('echoes:account', () => { const b = $('#remindCta'); if (b && EchoesAccount.daily()) b.outerHTML = `<span>${t().reminded}</span>`; });
 
   // --- Geometrie ---
   const R = 6371;
@@ -689,6 +693,9 @@
       const sb = $('#statsBtn');
       if (sb) sb.onclick = () => EchoesStats.open({ day, dayNo, state, countries });
       if ($('#acctCta')) $('#acctCta').onclick = () => EchoesAccount.open();
+      if ($('#remindCta')) $('#remindCta').onclick = async () => {
+        try { if (await EchoesAccount.remind()) $('#remindCta').outerHTML = `<span>${t().reminded}</span>`; } catch (e) { alert(e.message); }
+      };
       if ($('#installX')) $('#installX').onclick = () => { store.set('echoes.installHidden', true); $('.install-hint').remove(); };
       if ($('#installBtn')) $('#installBtn').onclick = async () => {
         installPrompt?.prompt();
@@ -1201,6 +1208,8 @@
         : `${TEST ? '' : statsHtml(d(3.1))}
       ${tomorrowText() ? `<p class="tomorrow"${d(3.15)}>${tomorrowText()}</p>` : ''}
       <p class="come-back"${d(3.2)}>${streak > 1 ? `<b>${t().streak(streak)}</b> · ` : ''}<span id="nextIn">${t().nextIn(Echoes.untilMidnight())}</span></p>
+      ${!TEST && window.EchoesAccount?.reminders() ? `<p class="remind-cta"${d(3.3)}>${EchoesAccount.daily() ? `<span>${t().reminded}</span>`
+        : `<button class="pill ghost" id="remindCta">${t().remind}</button>`}</p>` : ''}
       ${!TEST && window.EchoesAccount?.available() && !EchoesAccount.signedIn() ? `<p class="acct-cta"${d(3.4)}><button class="textbtn" id="acctCta">${t().keepStreak}</button></p>` : ''}`}
       ${gamesHtml(d(3.6))}
     </div>`;
