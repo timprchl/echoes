@@ -112,6 +112,13 @@ window.ECHOES_AUDIO = {
     "4": "033ba24c",
     "5": "f5c15928"
   },
+  "fukushima": {
+    "1": "d1113ec5",
+    "2": "bd54db76",
+    "3": "bb963c19",
+    "4": "06061e52",
+    "5": "94349593"
+  },
   "gagarin": {
     "1": "5063721b",
     "2": "767ce36e",
@@ -139,6 +146,13 @@ window.ECHOES_AUDIO = {
     "3": "16e64f84",
     "4": "37324d95",
     "5": "dedd79e0"
+  },
+  "indian-independence": {
+    "1": "54f08d44",
+    "2": "07fbd868",
+    "3": "e18e6096",
+    "4": "f75ed967",
+    "5": "6bcc0a8d"
   },
   "iphone-presentation": {
     "1": "91f5cbd0",
@@ -174,6 +188,13 @@ window.ECHOES_AUDIO = {
     "3": "93b1f675",
     "4": "7c78fd12",
     "5": "b72abbb9"
+  },
+  "maradona-1986": {
+    "1": "c9d1a966",
+    "2": "967088c8",
+    "3": "b1ae6451",
+    "4": "315661f3",
+    "5": "0306e522"
   },
   "march-on-washington": {
     "1": "4a95fa46",
@@ -295,4 +316,4 @@ window.ECHOES_AUDIO = {
     "5": "73b54c78"
   }
 };
-window.ECHOES_AUDIO_VERSION = 1796023358; // gegen veraltete Aufnahmen im Browser-Cache
+window.ECHOES_AUDIO_VERSION = 1796639646; // gegen veraltete Aufnahmen im Browser-Cache

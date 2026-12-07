@@ -432,6 +432,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1793559379
     }
   },
+  "fukushima": {
+    "1": {
+      "before": -24.6,
+      "after": -20.1,
+      "mtime": 1796633227
+    },
+    "2": {
+      "before": -22.5,
+      "after": -20.0,
+      "mtime": 1796633229
+    },
+    "3": {
+      "before": -25.4,
+      "after": -20.2,
+      "mtime": 1796633256
+    },
+    "4": {
+      "before": -20.6,
+      "after": -20.0,
+      "mtime": 1796633295
+    },
+    "5": {
+      "before": -28.5,
+      "after": -20.2,
+      "mtime": 1796633308
+    }
+  },
   "gagarin": {
     "1": {
       "before": -23.1,
@@ -538,6 +565,33 @@ window.ECHOES_LEVELS = {
       "before": -21.2,
       "after": -20.0,
       "mtime": 1795423700
+    }
+  },
+  "indian-independence": {
+    "1": {
+      "before": -23.8,
+      "after": -20.1,
+      "mtime": 1796631235
+    },
+    "2": {
+      "before": -20.2,
+      "after": -20.0,
+      "mtime": 1796632720
+    },
+    "3": {
+      "before": -25.7,
+      "after": -20.2,
+      "mtime": 1796632722
+    },
+    "4": {
+      "before": -23.1,
+      "after": -20.0,
+      "mtime": 1796633187
+    },
+    "5": {
+      "before": -23.0,
+      "after": -20.3,
+      "mtime": 1796633198
     }
   },
   "iphone-presentation": {
@@ -673,6 +727,33 @@ window.ECHOES_LEVELS = {
       "before": -31.9,
       "after": -21.6,
       "mtime": 1795423742
+    }
+  },
+  "maradona-1986": {
+    "1": {
+      "before": -23.0,
+      "after": -20.1,
+      "mtime": 1796639623
+    },
+    "2": {
+      "before": -22.4,
+      "after": -20.0,
+      "mtime": 1796639624
+    },
+    "3": {
+      "before": -21.2,
+      "after": -20.0,
+      "mtime": 1796639634
+    },
+    "4": {
+      "before": -21.7,
+      "after": -20.0,
+      "mtime": 1796639635
+    },
+    "5": {
+      "before": -15.8,
+      "after": -19.9,
+      "mtime": 1796639644
     }
   },
   "march-on-washington": {
