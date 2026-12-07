@@ -513,6 +513,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1796023295
     }
   },
+  "golden-gate-bridge": {
+    "1": {
+      "before": -23.6,
+      "after": -20.1,
+      "mtime": 1796640477
+    },
+    "2": {
+      "before": -22.8,
+      "after": -20.0,
+      "mtime": 1796641537
+    },
+    "3": {
+      "before": -33.1,
+      "after": -20.4,
+      "mtime": 1796641547
+    },
+    "4": {
+      "before": -17.0,
+      "after": -19.9,
+      "mtime": 1796641549
+    },
+    "5": {
+      "before": -24.5,
+      "after": -20.1,
+      "mtime": 1796641550
+    }
+  },
   "great-depression": {
     "1": {
       "before": -22.8,

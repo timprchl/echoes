@@ -133,6 +133,13 @@ window.ECHOES_AUDIO = {
     "4": "978d7b39",
     "5": "b9a741fd"
   },
+  "golden-gate-bridge": {
+    "1": "70de0e56",
+    "2": "94baaf1b",
+    "3": "947f77d3",
+    "4": "1207220a",
+    "5": "3bd2538d"
+  },
   "great-depression": {
     "1": "817d565e",
     "2": "93062fd6",
@@ -316,4 +323,4 @@ window.ECHOES_AUDIO = {
     "5": "73b54c78"
   }
 };
-window.ECHOES_AUDIO_VERSION = 1796639646; // gegen veraltete Aufnahmen im Browser-Cache
+window.ECHOES_AUDIO_VERSION = 1796641579; // gegen veraltete Aufnahmen im Browser-Cache

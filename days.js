@@ -956,7 +956,7 @@ window.ECHOES_DAYS = [
         who: 'Engineer on the launch crew',
         style: 'Russian man in his 30s, Russian accent, excited',
         pitch: 1, rate: 1.05,
-        text: 'Our rocket stood on the steppe in the autumn wind, a polished metal ball in its nose. When the first satellite ever to orbit the Earth beeped overhead, we wept and hugged. The Americans had boasted they\'d be first, but our Soviet land was.',
+        text: 'Autumn wind on the steppe, in the Geophysical Year. Our Soviet rocket lifted the first artificial moon into orbit, a polished ball with a beeping radio. When the signal passed over us we wept. The Americans had boasted they\'d be first.',
         note: 'Sputnik weighed 83 kilograms and sent out a simple radio beep.',
       },
       {
@@ -2720,7 +2720,8 @@ window.ECHOES_DAYS = [
 
   {
     id: 'golden-gate-bridge',
-    status: 'draft',
+    status: 'live',
+    on: '2026-12-14',
     year: 1937,
     lat: 37.8199,
     lon: -122.4783,
@@ -2733,6 +2734,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Seaman’s daughter, Norway',
         style: 'Norwegian woman in her 80s speaking English with a Norwegian accent, gentle and dreamy',
+        voiceId: 'RILOU7YmBhvwJGDGjNmP', voiceName: 'Jane (british)',
         pitch: 1.05, rate: 0.9,
         text: 'Father wrote from a port on the far side of the world. A whole city, he said, had come out in its Sunday clothes on a Thursday morning, to walk somewhere nobody had ever been able to walk before. I kept that letter under my pillow all summer.',
         note: 'Opening day, 27 May 1937, was a Thursday.',
@@ -2740,6 +2742,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Unemployed carpenter',
         style: 'American man in his 40s, worn but humorous',
+        voiceId: 'EkK5I93UQWFDigLMpZcX', voiceName: 'James (american)',
         pitch: 0.9, rate: 0.95,
         text: 'Years of breadlines and dust storms, and the president talking to us on the radio by the fireside. Swing bands on the jukebox, a cartoon princess with seven little men at the pictures. That month a great silver airship had burned up on the newsreels.',
         note: 'The 1930s: the Great Depression, Roosevelt’s “fireside chats”, swing music, Disney’s “Snow White” (1937) and the Hindenburg disaster (6 May 1937).',
@@ -2747,6 +2750,7 @@ window.ECHOES_DAYS = [
       {
         who: 'Fisherman\'s wife',
         style: 'Italian-American woman in her 40s, lively and practical',
+        voiceId: 'ocb5roe7gELIkZqiOElv', voiceName: 'Clara (italian)',
         pitch: 1.05, rate: 1.05,
         text: 'Late May, but cold – the fog rolls in off the ocean every afternoon like a wall. Dry golden hills, eucalyptus on the ridges, pelicans over the water. Out west there is nothing but sea until Asia.',
         note: 'Cool, foggy summers are typical of the northern California coast, and eucalyptus trees line its hills. The bridge spans the Golden Gate strait, the entrance from the Pacific into the bay.',
@@ -2754,13 +2758,15 @@ window.ECHOES_DAYS = [
       {
         who: 'Bridge painter',
         style: 'American man in his 30s, cocky and cheerful',
+        voiceId: 'wBXNqKUATyqu0RtYt25i', voiceName: 'Adam (american)',
         pitch: 0.95, rate: 1.05,
-        text: 'Four years we hung over the strait on cables, and a few of us fell into the net. Today the longest span in the world opens to 200,000 on foot, cars tomorrow. The president signals the start by telegraph key from Washington.',
-        note: 'The men saved by the net called themselves the “Halfway to Hell Club”. At 1,280 m, the main span was the longest of any suspension bridge at the time. Franklin D. Roosevelt signalled the opening by telegraph from Washington.',
+        text: 'Four years we hung over the strait on cables, and a few of us fell into the net. Today our orange-red span, longest in the world, opens across the gate to the Pacific: 200,000 on foot, cars tomorrow. The president signals by telegraph.',
+        note: 'The men saved by the net called themselves the “Halfway to Hell Club”. The bridge is painted International Orange. At 1,280 m, the main span was the longest of any suspension bridge at the time. Franklin D. Roosevelt signalled the opening by telegraph from Washington.',
       },
       {
         who: 'Toll collector, San Francisco',
         style: 'American man in his 50s, friendly and matter-of-fact',
+        voiceId: 'uju3wxzG5OhpWcoi3SMy', voiceName: 'Michael C. Vincent (american)',
         pitch: 0.9, rate: 0.95,
         text: 'On the twenty-seventh of May 1937, the Golden Gate Bridge opened in San Francisco – first to people on foot, the next day to cars. It was the longest suspension bridge in the world, built under chief engineer Joseph Strauss.',
         note: 'The main span is 1,280 m long; the towers rise 227 m above the water.',
@@ -2953,8 +2959,8 @@ window.ECHOES_DAYS = [
         who: 'Shop assistant',
         style: 'Woman in her 50s, chatty and nostalgic',
         pitch: 1.1, rate: 1.05,
-        text: 'Shoulder pads, big hair, a Walkman on every bus. Music videos played all day on a new channel, and we saved for a video recorder the size of a suitcase. The Cold War dragged on, and a new man had just taken over in the East.',
-        note: 'Mid-1980s: MTV, the Walkman, early home video recorders, pop-star culture and the Cold War, with Gorbachev newly in power (March 1985).',
+        text: 'Shoulder pads, big hair, a Walkman on every bus. Music videos all day on a new channel, the first shiny compact discs in our shop window. Pop stars suddenly cared about the world\'s problems. A new man had just taken over in the East.',
+        note: 'Mid-1980s: MTV, the Walkman, the first compact discs, pop stars turning to charity and politics, and the Cold War with Gorbachev newly in power (March 1985).',
       },
       {
         who: 'Ticket tout',
@@ -2967,8 +2973,8 @@ window.ECHOES_DAYS = [
         who: 'Stagehand',
         style: 'British man in his 50s, gruff but sentimental',
         pitch: 0.9, rate: 1,
-        text: 'Sixteen hours of music against famine in Africa, one stage here and one across the Atlantic. Last Christmas\'s charity single started it. A drummer takes Concorde to play both; the Prince and Princess sit by the twin towers.',
-        note: 'Phil Collins played in London, then flew on Concorde to Philadelphia. Prince Charles and Princess Diana attended at Wembley. The concert followed the Band Aid single of December 1984 and raised money for famine relief in Ethiopia.',
+        text: 'Sixteen hours of music against famine in Ethiopia, one stage here and one across the Atlantic. Two Irish organisers started it after a Christmas charity single. A drummer takes Concorde to play both; the Prince and Princess sit by the twin towers.',
+        note: 'Phil Collins played in London, then flew on Concorde to Philadelphia. Prince Charles and Princess Diana attended at Wembley. Bob Geldof and Midge Ure had organised the Band Aid single of December 1984; the concert raised money for famine relief in Ethiopia.',
       },
       {
         who: 'Steward, Wembley, London',
@@ -3215,8 +3221,8 @@ window.ECHOES_DAYS = [
         who: 'Petrol-station attendant',
         style: 'Man in his 70s remembering his youth, chatty and wry',
         pitch: 0.95, rate: 1.05,
-        text: 'Oil had become so dear that some countries banned Sunday driving. Elsewhere, bicycles filled the streets, a little red book sat in every pocket, and wall posters attacked an ancient philosopher. A president resigned over a burglary.',
-        note: '1973–74: oil crisis and car-free Sundays; Nixon resigned in August 1974. Added the Cultural Revolution context (Little Red Book, the 1974 \'Criticize Lin Biao and Confucius\' campaign) as a regional and year clue without naming a place.',
+        text: 'Oil had become so dear that some countries banned Sunday driving. Pocket calculators were the new wonder, cassettes played in every kitchen, and far away a president resigned over a burglary.',
+        note: '1973–74: oil crisis and car-free Sundays; Nixon resigned in August 1974. The China clues (Little Red Book, anti-Confucius posters) are removed, so the voice gives only the era, not the place.',
       },
       {
         who: 'Persimmon farmer',
@@ -3229,8 +3235,8 @@ window.ECHOES_DAYS = [
         who: 'Commune farmer',
         style: 'Chinese man in his 60s speaking English with a Mandarin accent, still amazed',
         pitch: 0.85, rate: 0.95,
-        text: 'A quarter century after the revolution, our commune dug a well against the drought. The spade hit a clay head with a face. Then bronze arrowheads, horses, rows of life-size warriors: an army buried to guard the first emperor.',
-        note: 'Removed ABBA/Nixon dependence and added \'a quarter century after the revolution\' (1949 + 25 = 1974) to narrow the year and country. Kept the clay head, horses and warriors guarding the first emperor.',
+        text: 'Our commune dug a well against the drought. The spade struck a clay head, then bronze arrowheads: ranks of life-size clay soldiers, no two faces alike, still guarding the tomb of the emperor who first united our land.',
+        note: 'Makes the find recognisable as the army of clay soldiers at the tomb of the first emperor who unified the country, without naming the army, emperor, country or date. The \'25 years after the revolution\' date clue is dropped.',
       },
       {
         who: 'Villager, Xi’an',
@@ -3371,8 +3377,8 @@ window.ECHOES_DAYS = [
         who: 'Telegraph operator',
         style: 'Man in his 30s, clipped and hurried',
         pitch: 0.95, rate: 1.1,
-        text: 'That August the wires were full of war, weeks after an archduke\'s murder. The great liner had sunk two years before, Ford\'s cars rolled off assembly lines, and steam shovels and dynamite moved mountains for a giant ditch.',
-        note: 'The First World War began in late July and early August 1914 after the assassination of Archduke Franz Ferdinand; the Titanic sank in 1912. Steam shovels and dynamite drove the era\'s giant engineering projects.',
+        text: 'The wires hummed day and night with news of mobilising armies. Motorcars were still a rich man\'s toy, flickering picture shows drew crowds, and engineers boasted that nothing was too big to cut through.',
+        note: 'Summer 1914: mobilisation preceded the First World War. Early motorcars were a luxury, cinema was a popular novelty, and large engineering projects showed confidence in technology.',
       },
       {
         who: 'Laundress',
@@ -3385,8 +3391,8 @@ window.ECHOES_DAYS = [
         who: 'Ship\'s stoker',
         style: 'American man in his 30s, rough voice, awestruck',
         pitch: 0.85, rate: 1,
-        text: 'Our ship slid into the first chamber, the gates closed behind us, and the water lifted us into the jungle hills, over a man-made lake, then down to the Pacific. The narrow isthmus was cut through at last, and the war drowned the news.',
-        note: 'Three sets of locks lift ships about 26 m to Gatun Lake. The canal crosses the Isthmus of Panama, and the war pushed the opening off the front pages.',
+        text: 'Ours was the first steamer through the new canal between two oceans. Locks lifted us into the jungle hills, over a lake, then down to the Pacific. American flags flew over that Central American strip, and the war drowned the news.',
+        note: 'Three sets of locks lift ships about 26 m to Gatun Lake. The US ran the canal across the Isthmus of Panama, and the war pushed the opening off the front pages.',
       },
       {
         who: 'Lock keeper, Panama',
