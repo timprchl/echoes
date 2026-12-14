@@ -273,6 +273,13 @@ window.ECHOES_AUDIO = {
     "4": "288e21ec",
     "5": "331b8a6d"
   },
+  "sputnik": {
+    "1": "cc19c1a3",
+    "2": "46700868",
+    "3": "b0b6cbfa",
+    "4": "0498770d",
+    "5": "379f1b26"
+  },
   "statue-of-liberty": {
     "1": "eb3e05d6",
     "2": "29c3bdf7",
@@ -323,4 +330,4 @@ window.ECHOES_AUDIO = {
     "5": "73b54c78"
   }
 };
-window.ECHOES_AUDIO_VERSION = 1796641579; // gegen veraltete Aufnahmen im Browser-Cache
+window.ECHOES_AUDIO_VERSION = 1797237407; // gegen veraltete Aufnahmen im Browser-Cache

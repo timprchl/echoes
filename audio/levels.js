@@ -1053,6 +1053,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1793544966
     }
   },
+  "sputnik": {
+    "1": {
+      "before": -21.2,
+      "after": -20.0,
+      "mtime": 1797237384
+    },
+    "2": {
+      "before": -21.7,
+      "after": -20.0,
+      "mtime": 1797237385
+    },
+    "3": {
+      "before": -19.9,
+      "after": -20.0,
+      "mtime": 1797237388
+    },
+    "4": {
+      "before": -27.0,
+      "after": -20.0,
+      "mtime": 1797237391
+    },
+    "5": {
+      "before": -23.5,
+      "after": -20.1,
+      "mtime": 1797237405
+    }
+  },
   "statue-of-liberty": {
     "1": {
       "before": -21.6,
