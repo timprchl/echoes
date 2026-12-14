@@ -147,6 +147,13 @@ window.ECHOES_AUDIO = {
     "4": "dbbc1a2c",
     "5": "5794db2e"
   },
+  "heart-transplant": {
+    "1": "7cc3139d",
+    "2": "bd8c31cc",
+    "3": "fb080d2e",
+    "4": "78f4e135",
+    "5": "7194ae2b"
+  },
   "hong-kong-handover": {
     "1": "28641e58",
     "2": "4c6dac62",
@@ -322,6 +329,13 @@ window.ECHOES_AUDIO = {
     "4": "88264514",
     "5": "b0d2a536"
   },
+  "world-cup-final-2014": {
+    "1": "287ad412",
+    "2": "ecf91ea4",
+    "3": "17289569",
+    "4": "34560721",
+    "5": "0dfad6dc"
+  },
   "wright-flight": {
     "1": "a09663c4",
     "2": "aac8ecb4",
@@ -330,4 +344,4 @@ window.ECHOES_AUDIO = {
     "5": "73b54c78"
   }
 };
-window.ECHOES_AUDIO_VERSION = 1797237407; // gegen veraltete Aufnahmen im Browser-Cache
+window.ECHOES_AUDIO_VERSION = 1797237788; // gegen veraltete Aufnahmen im Browser-Cache

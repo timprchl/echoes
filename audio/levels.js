@@ -567,6 +567,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1794850384
     }
   },
+  "heart-transplant": {
+    "1": {
+      "before": -16.0,
+      "after": -19.9,
+      "mtime": 1797237781
+    },
+    "2": {
+      "before": -18.8,
+      "after": -20.0,
+      "mtime": 1797237782
+    },
+    "3": {
+      "before": -38.2,
+      "after": -21.4,
+      "mtime": 1797237784
+    },
+    "4": {
+      "before": -23.0,
+      "after": -20.2,
+      "mtime": 1797237785
+    },
+    "5": {
+      "before": -27.5,
+      "after": -20.3,
+      "mtime": 1797237787
+    }
+  },
   "hong-kong-handover": {
     "1": {
       "before": -25.7,
@@ -1240,6 +1267,33 @@ window.ECHOES_LEVELS = {
       "before": -22.8,
       "after": -20.0,
       "mtime": 1796023236
+    }
+  },
+  "world-cup-final-2014": {
+    "1": {
+      "before": -20.8,
+      "after": -20.0,
+      "mtime": 1797237586
+    },
+    "2": {
+      "before": -23.0,
+      "after": -20.1,
+      "mtime": 1797237587
+    },
+    "3": {
+      "before": -21.5,
+      "after": -20.1,
+      "mtime": 1797237589
+    },
+    "4": {
+      "before": -24.0,
+      "after": -20.0,
+      "mtime": 1797237600
+    },
+    "5": {
+      "before": -18.7,
+      "after": -20.0,
+      "mtime": 1797237602
     }
   },
   "wright-flight": {
