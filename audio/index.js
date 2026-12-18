@@ -7,6 +7,13 @@ window.ECHOES_AUDIO = {
     "4": "178aa648",
     "5": "13cc0b1e"
   },
+  "baumgartner-jump": {
+    "1": "26e8153c",
+    "2": "da78293f",
+    "3": "67bf8107",
+    "4": "2b7c9a59",
+    "5": "ae1d4a4d"
+  },
   "beatles-ed-sullivan": {
     "1": "5135718e",
     "2": "71284e68",
@@ -154,6 +161,13 @@ window.ECHOES_AUDIO = {
     "4": "78f4e135",
     "5": "7194ae2b"
   },
+  "hindenburg": {
+    "1": "ec6fdb57",
+    "2": "080171db",
+    "3": "9814b816",
+    "4": "60347192",
+    "5": "422f3155"
+  },
   "hong-kong-handover": {
     "1": "28641e58",
     "2": "4c6dac62",
@@ -189,6 +203,13 @@ window.ECHOES_AUDIO = {
     "4": "83fec462",
     "5": "879cd3e8"
   },
+  "live-aid": {
+    "1": "312b801e",
+    "2": "1619ad69",
+    "3": "c1cba1ba",
+    "4": "7c97ebdd",
+    "5": "89305d7c"
+  },
   "machu-picchu": {
     "1": "f45dc3dd",
     "2": "d491881e",
@@ -216,6 +237,13 @@ window.ECHOES_AUDIO = {
     "3": "02661b4a",
     "4": "36ee0eca",
     "5": "05e4c2d7"
+  },
+  "messi-world-cup-2022": {
+    "1": "83208c83",
+    "2": "ea1e61ea",
+    "3": "5bce1e25",
+    "4": "edd596b3",
+    "5": "e8a2119b"
   },
   "miracle-on-the-hudson": {
     "1": "e18f6060",
@@ -259,6 +287,13 @@ window.ECHOES_AUDIO = {
     "4": "e847b555",
     "5": "662749e6"
   },
+  "penicillin": {
+    "1": "c60ba340",
+    "2": "ab985367",
+    "3": "ed5b0a7e",
+    "4": "0161cb8b",
+    "5": "30dd4af8"
+  },
   "pokemon-go": {
     "1": "2ff3bd13",
     "2": "298b64b0",
@@ -272,6 +307,13 @@ window.ECHOES_AUDIO = {
     "3": "605ff037",
     "4": "379c71fc",
     "5": "4c297ede"
+  },
+  "san-francisco-1906": {
+    "1": "d605a17f",
+    "2": "d56c6714",
+    "3": "4b8143c0",
+    "4": "dca698af",
+    "5": "531c7cab"
   },
   "september-11": {
     "1": "18538fe4",
@@ -294,12 +336,19 @@ window.ECHOES_AUDIO = {
     "4": "892cbaf8",
     "5": "a8c1d207"
   },
+  "sydney-opera-house": {
+    "1": "4240bd9d",
+    "2": "3c21ce7e",
+    "3": "ef9727e8",
+    "4": "e44938c0",
+    "5": "cb9ff4e5"
+  },
   "thai-cave-rescue": {
-    "1": "4160fc6c",
-    "2": "a900e60f",
-    "3": "f257e026",
-    "4": "5aae4922",
-    "5": "94f0026c"
+    "1": "2fe0b07c",
+    "2": "6f8878e6",
+    "3": "20fa171d",
+    "4": "9a5eacb7",
+    "5": "dba34ef3"
   },
   "titanic": {
     "1": "07e75b87",
@@ -322,12 +371,26 @@ window.ECHOES_AUDIO = {
     "4": "c3bb3220",
     "5": "e1dc5a49"
   },
+  "un-founded": {
+    "1": "8cef98f4",
+    "2": "2232ac53",
+    "3": "8b774f39",
+    "4": "bd9251a3",
+    "5": "c3d081d1"
+  },
   "versailles": {
     "1": "55a0baab",
     "2": "24db2bd3",
     "3": "a41065fc",
     "4": "88264514",
     "5": "b0d2a536"
+  },
+  "waterloo": {
+    "1": "50b8b2bc",
+    "2": "07483cd0",
+    "3": "2a427b12",
+    "4": "3788e6c3",
+    "5": "23ed5f62"
   },
   "world-cup-final-2014": {
     "1": "287ad412",
@@ -344,4 +407,4 @@ window.ECHOES_AUDIO = {
     "5": "73b54c78"
   }
 };
-window.ECHOES_AUDIO_VERSION = 1797237788; // gegen veraltete Aufnahmen im Browser-Cache
+window.ECHOES_AUDIO_VERSION = 1797595232; // gegen veraltete Aufnahmen im Browser-Cache

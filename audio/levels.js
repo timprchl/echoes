@@ -27,6 +27,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1793629247
     }
   },
+  "baumgartner-jump": {
+    "1": {
+      "before": -20.7,
+      "after": -20.0,
+      "mtime": 1797594498
+    },
+    "2": {
+      "before": -24.4,
+      "after": -20.0,
+      "mtime": 1797594500
+    },
+    "3": {
+      "before": -23.8,
+      "after": -20.1,
+      "mtime": 1797594501
+    },
+    "4": {
+      "before": -22.7,
+      "after": -20.1,
+      "mtime": 1797594503
+    },
+    "5": {
+      "before": -17.4,
+      "after": -19.9,
+      "mtime": 1797594511
+    }
+  },
   "beatles-ed-sullivan": {
     "1": {
       "before": -21.4,
@@ -594,6 +621,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1797237787
     }
   },
+  "hindenburg": {
+    "1": {
+      "before": -23.1,
+      "after": -20.0,
+      "mtime": 1797594005
+    },
+    "2": {
+      "before": -22.0,
+      "after": -20.0,
+      "mtime": 1797594006
+    },
+    "3": {
+      "before": -24.9,
+      "after": -20.1,
+      "mtime": 1797594008
+    },
+    "4": {
+      "before": -22.9,
+      "after": -20.1,
+      "mtime": 1797594011
+    },
+    "5": {
+      "before": -16.0,
+      "after": -20.0,
+      "mtime": 1797594012
+    }
+  },
   "hong-kong-handover": {
     "1": {
       "before": -25.7,
@@ -729,6 +783,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1794163050
     }
   },
+  "live-aid": {
+    "1": {
+      "before": -23.9,
+      "after": -20.2,
+      "mtime": 1797595223
+    },
+    "2": {
+      "before": -23.2,
+      "after": -20.0,
+      "mtime": 1797595225
+    },
+    "3": {
+      "before": -22.4,
+      "after": -20.1,
+      "mtime": 1797595227
+    },
+    "4": {
+      "before": -21.9,
+      "after": -20.3,
+      "mtime": 1797595229
+    },
+    "5": {
+      "before": -23.0,
+      "after": -20.0,
+      "mtime": 1797595230
+    }
+  },
   "machu-picchu": {
     "1": {
       "before": -22.4,
@@ -835,6 +916,33 @@ window.ECHOES_LEVELS = {
       "before": -34.3,
       "after": -20.5,
       "mtime": 1793629509
+    }
+  },
+  "messi-world-cup-2022": {
+    "1": {
+      "before": -21.7,
+      "after": -20.2,
+      "mtime": 1797594572
+    },
+    "2": {
+      "before": -25.6,
+      "after": -20.0,
+      "mtime": 1797594574
+    },
+    "3": {
+      "before": -24.1,
+      "after": -20.1,
+      "mtime": 1797594576
+    },
+    "4": {
+      "before": -24.1,
+      "after": -20.1,
+      "mtime": 1797594579
+    },
+    "5": {
+      "before": -18.6,
+      "after": -20.0,
+      "mtime": 1797594581
     }
   },
   "miracle-on-the-hudson": {
@@ -999,6 +1107,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1794850161
     }
   },
+  "penicillin": {
+    "1": {
+      "before": -21.8,
+      "after": -20.1,
+      "mtime": 1797594918
+    },
+    "2": {
+      "before": -22.9,
+      "after": -20.0,
+      "mtime": 1797594920
+    },
+    "3": {
+      "before": -16.4,
+      "after": -20.0,
+      "mtime": 1797594921
+    },
+    "4": {
+      "before": -24.2,
+      "after": -20.1,
+      "mtime": 1797594922
+    },
+    "5": {
+      "before": -22.1,
+      "after": -20.1,
+      "mtime": 1797594924
+    }
+  },
   "pokemon-go": {
     "1": {
       "before": -26.1,
@@ -1051,6 +1186,33 @@ window.ECHOES_LEVELS = {
       "before": -16.6,
       "after": -19.9,
       "mtime": 1794850172
+    }
+  },
+  "san-francisco-1906": {
+    "1": {
+      "before": -18.3,
+      "after": -20.0,
+      "mtime": 1797594837
+    },
+    "2": {
+      "before": -18.7,
+      "after": -20.0,
+      "mtime": 1797594838
+    },
+    "3": {
+      "before": -21.4,
+      "after": -20.0,
+      "mtime": 1797594841
+    },
+    "4": {
+      "before": -23.1,
+      "after": -20.0,
+      "mtime": 1797594843
+    },
+    "5": {
+      "before": -23.8,
+      "after": -20.0,
+      "mtime": 1797594844
     }
   },
   "september-11": {
@@ -1134,31 +1296,58 @@ window.ECHOES_LEVELS = {
       "mtime": 1796023325
     }
   },
-  "thai-cave-rescue": {
+  "sydney-opera-house": {
     "1": {
-      "before": -20.0,
-      "after": -20.0,
-      "mtime": 1794850076
+      "before": -22.0,
+      "after": -20.1,
+      "mtime": 1797595065
     },
     "2": {
-      "before": -25.4,
+      "before": -22.3,
       "after": -20.1,
-      "mtime": 1794850077
+      "mtime": 1797595066
     },
     "3": {
-      "before": -20.4,
-      "after": -20.0,
-      "mtime": 1794850079
+      "before": -22.3,
+      "after": -20.1,
+      "mtime": 1797595067
     },
     "4": {
-      "before": -22.0,
-      "after": -20.0,
-      "mtime": 1794850080
+      "before": -15.1,
+      "after": -19.9,
+      "mtime": 1797595077
     },
     "5": {
-      "before": -23.7,
+      "before": -20.3,
       "after": -20.0,
-      "mtime": 1794850081
+      "mtime": 1797595087
+    }
+  },
+  "thai-cave-rescue": {
+    "1": {
+      "before": -22.0,
+      "after": -20.1,
+      "mtime": 1797594704
+    },
+    "2": {
+      "before": -24.2,
+      "after": -20.0,
+      "mtime": 1797594705
+    },
+    "3": {
+      "before": -21.4,
+      "after": -20.0,
+      "mtime": 1797594706
+    },
+    "4": {
+      "before": -23.0,
+      "after": -20.0,
+      "mtime": 1797594707
+    },
+    "5": {
+      "before": -23.4,
+      "after": -20.1,
+      "mtime": 1797594709
     }
   },
   "titanic": {
@@ -1242,6 +1431,33 @@ window.ECHOES_LEVELS = {
       "mtime": 1795423781
     }
   },
+  "un-founded": {
+    "1": {
+      "before": -20.4,
+      "after": -20.0,
+      "mtime": 1797594445
+    },
+    "2": {
+      "before": -23.1,
+      "after": -20.1,
+      "mtime": 1797594446
+    },
+    "3": {
+      "before": -26.2,
+      "after": -20.3,
+      "mtime": 1797594456
+    },
+    "4": {
+      "before": -17.1,
+      "after": -20.0,
+      "mtime": 1797594458
+    },
+    "5": {
+      "before": -24.1,
+      "after": -20.0,
+      "mtime": 1797594459
+    }
+  },
   "versailles": {
     "1": {
       "before": -18.7,
@@ -1267,6 +1483,33 @@ window.ECHOES_LEVELS = {
       "before": -22.8,
       "after": -20.0,
       "mtime": 1796023236
+    }
+  },
+  "waterloo": {
+    "1": {
+      "before": -24.8,
+      "after": -20.2,
+      "mtime": 1797594295
+    },
+    "2": {
+      "before": -21.4,
+      "after": -20.1,
+      "mtime": 1797594297
+    },
+    "3": {
+      "before": -23.3,
+      "after": -20.1,
+      "mtime": 1797594298
+    },
+    "4": {
+      "before": -39.8,
+      "after": -21.5,
+      "mtime": 1797594309
+    },
+    "5": {
+      "before": -17.1,
+      "after": -20.0,
+      "mtime": 1797594310
     }
   },
   "world-cup-final-2014": {
